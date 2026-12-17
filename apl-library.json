@@ -1,9 +1,9 @@
 {
-  "name": "nonebot_adapter_onebot",
+  "name": "nonebot",
   "package": "nonebot-adapter-onebot",
   "version": "1.0.0",
-  "title": "مكتبة nonebot_adapter_onebot للغة APL",
-  "description": "مكتبة nonebot_adapter_onebot للغة APL. كلمات عربية للغة APL تلف حزمة nonebot.",
+  "title": "مكتبة nonebot للغة APL",
+  "description": "مكتبة nonebot للغة APL. كلمات عربية للغة APL تلف حزمة nonebot.",
   "entry": "nonebot_adapter_onebot_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",
