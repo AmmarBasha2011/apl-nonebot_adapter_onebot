@@ -1,0 +1,20 @@
+{
+  "name": "nonebot_adapter_onebot",
+  "package": "nonebot-adapter-onebot",
+  "version": "1.0.0",
+  "title": "مكتبة nonebot_adapter_onebot للغة APL",
+  "description": "مكتبة nonebot_adapter_onebot للغة APL. كلمات عربية للغة APL تلف حزمة nonebot.",
+  "entry": "nonebot_adapter_onebot_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "nonebot-adapter-onebot"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "nonebot_adapter_onebot"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-nonebot_adapter_onebot"
+}
