@@ -1,11 +1,11 @@
-# مكتبة nonebot_adapter_onebot للغة APL
+# مكتبة nonebot للغة APL
 
-مكتبة nonebot_adapter_onebot للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `nonebot`.
+مكتبة nonebot للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `nonebot`.
 
 ## التثبيت
 
 ```
-عمار مكتبة تحميل nonebot_adapter_onebot
+عمار مكتبة تحميل nonebot
 ```
 
 أو من داخل مشروعك:
